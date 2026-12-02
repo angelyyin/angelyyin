@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t">
+<title id="t">Анна Норбоева. Разработка на 1С, SQL-аналитика, Python.</title>
+<defs><clipPath id="c"><rect width="1280" height="360" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)">
+  <rect width="1280" height="360" fill="#efe9dd"/>
+  <!-- плоская геометрия справа -->
+  <circle cx="1040" cy="190" r="150" fill="#c8553d"/>
+  <circle cx="1130" cy="190" r="150" fill="none" stroke="#1f2a24" stroke-width="2"/>
+  <rect x="880" y="190" width="300" height="170" fill="#1f2a24"/>
+  <path d="M880 190 A150 150 0 0 1 1180 190 Z" fill="#e4b95b"/>
+  <circle cx="1040" cy="190" r="6" fill="#efe9dd"/>
+  <line x1="820" y1="40" x2="820" y2="320" stroke="#1f2a24" stroke-width="1" opacity=".35"/>
+  <!-- текст -->
+  <g fill="#1f2a24">
+    <text x="64" y="70" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="14" letter-spacing="3">МГТУ «СТАНКИН» / 2024—2028</text>
+    <text x="64" y="176" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="400" letter-spacing="-2">Анна</text>
+    <text x="64" y="262" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-style="italic" letter-spacing="-2">Норбоева</text>
+    <line x1="64" y1="290" x2="420" y2="290" stroke="#1f2a24" stroke-width="1.5"/>
+    <text x="64" y="320" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" letter-spacing="1">1С  ·  SQL  ·  Python</text>
+  </g>
+</g>
+</svg>

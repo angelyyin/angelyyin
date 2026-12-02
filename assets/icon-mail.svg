@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Почта">
+<circle cx="48" cy="48" r="46" fill="#1f2a24"/>
+<rect x="24" y="31" width="48" height="34" rx="4" fill="none" stroke="#efe9dd" stroke-width="3.5"/>
+<path d="M26 35 L48 52 L70 35" fill="none" stroke="#efe9dd" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

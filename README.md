@@ -33,7 +33,7 @@
 | Проект | О чём | Технологии |
 |---|---|---|
 | [**sapr-bar**](https://github.com/angelyyin/sapr-bar) | Расчёт стержневых систем методом перемещений: собственный метод Гаусса, проверка данных, эпюры, PDF-отчёт | Python · PySide6 · NumPy · Matplotlib |
-| [**sql-shop-analytics**](https://github.com/angelyyin/sql-shop-analytics) | 10 аналитических запросов к базе магазина: CTE, оконные функции, ABC, RFM, когорты. Данные учебные | PostgreSQL · SQL · Pandas |
+| [**project-sql-shop-analytics**](https://github.com/angelyyin/project-sql-shop-analytics) | 10 аналитических запросов к базе магазина: CTE, оконные функции, ABC, RFM, когорты. Данные учебные | PostgreSQL · SQL · Pandas |
 
 <br />
 

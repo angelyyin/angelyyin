@@ -47,6 +47,6 @@
 
 ### Связаться
 
-Telegram: [@angelyyin](https://t.me/angelyyin) · Почта: ilw73s@icloud.com
-
-<br />
+<a href="https://t.me/angelyyin"><img src="./assets/icon-telegram.svg" alt="Telegram" width="44" /></a>
+&nbsp;
+<a href="mailto:ilw73s@icloud.com"><img src="./assets/icon-mail.svg" alt="Почта" width="44" /></a>
